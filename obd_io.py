@@ -90,7 +90,7 @@ class OBDPort:
              parity = par, stopbits = sb, bytesize = databits,timeout = to)
              
          except serial.SerialException as e:
-             print e
+             print(e)
              self.State = 0
              return None
              
